@@ -8,3 +8,4 @@ Function | Description
 newEvent(name) | Creates a new event object with name
 Event:call(...) | Calls the event to all, with the pars (...)
 pull(name, f) | Schedules f() to be called when name is called
+callEvent(name, ...) | Explicitly calls name with the pars (...)
