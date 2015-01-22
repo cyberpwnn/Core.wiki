@@ -6,7 +6,7 @@ This is an example object
 local Object = CPI.object() --Initialize an empty object for use.
 
 function newObject(par1, par2)
-  local self = CPI.object(Object) --Link the object created above for use in this function, this is the constructor
+  local self = CPI.object(Object) --Link the object created above for use in this function.
   self.par1 = par1 --Store par1 into the self object for later use  
   self.par2 = par2 --Store par2 into the self object for later use
   self.var1 = "Anything you want"
@@ -14,7 +14,7 @@ function newObject(par1, par2)
   return self --This returns the self object. This is required
 end
 
-function Object:example1(s) -- Object:name() is required for a function otherwise set as name()
+function Object:example1(s) -- Object:name() is required for a function
   print(s.. " and par1 is " .. self.par1) -- Looks up the specific object variable.
 end
 ```
