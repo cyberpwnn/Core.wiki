@@ -5,7 +5,7 @@ All functions are called as CPI.functionName(pars)
 
 Function | Second Header
 ------------- | -------------
-requireAPI(name)  | Returns when that api is marked as loaded. This prevents lua from loading your api until that file is loaded. You can use the name of the api, or the direct path if you need to.
+requireAPI(name)  | Returns when that api is marked as loaded. This prevents lua from loading your api until that file is loaded. You can use the name of the api, or the direct path if you need to. For more information on loading apis, check out [[Requiring Libraries|Requiring Libraries]]
 object(o) | Returns an empty object, used for plugging it back in. If you supply the object created, however, it will return a self object with the object supplied. Check out [[Objective Functionality|Objective Functionality]].
 output(text, color) | Outputs debug information to the screen, debugger, and or monitor with the supplied color.
 inf(text) | Outputs as *Information.
