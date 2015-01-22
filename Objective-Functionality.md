@@ -6,7 +6,7 @@ This is an example object
 local Object = CPI.object() --Initialize an empty object for use.
 
 function newObject(par1, par2)
-  local self = CPI.object(Object) --Link the object created above for use in this function.
+  local self = CPI.object(Object) --Link the object created above for use here.
   self.par1 = par1 --Store par1 into the self object for later use  
   self.par2 = par2 --Store par2 into the self object for later use
   self.var1 = "Anything you want"
