@@ -22,7 +22,7 @@ end
 This is an example use for this object
 ```lua
 local ex1 = newObject("hello 1", 4) --Create object and store it in ex1
-local ex2 = newObject("hello 2", false) --Create another object and store it in ex2
+local ex2 = newObject("hello 2", false) --Create object and store it in ex2
 
 ex1:example1("Test") --Outputs "Test and par1 is hello 1"
 ex2:example1("Testing") --Outputs "Testing and par1 is hello 2"
