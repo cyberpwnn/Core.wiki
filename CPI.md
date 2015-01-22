@@ -3,11 +3,10 @@ The API CPI, stands for Core Programming Interface. This api is helpful for debu
 ## Functions
 All functions are called as CPI.functionName(pars)
 
-requireAPI(name) --Returns when that api is marked as loaded. This prevents lua from loading your api until that file is loaded
-
-inf(s) --Outputs in an information color
-
 Function | Second Header
 ------------- | -------------
-requireAPI(name)  | Returns when that api is marked as loaded. This prevents lua from loading your api until that file is loaded
-Content Cell  | Content Cell
+requireAPI(name)  | Returns when that api is marked as loaded. This prevents lua from loading your api until that file is loaded. You can use the name of the api, or the direct path if you need to.
+inf(text) | Outputs debug information to the screen, debugger, and or monitor. Displayed as *Information
+wrn(text) | Outputs debug information to the screen, debugger, and or monitor. Displayed as *Warnings
+err(text) | Outputs debug information to the screen, debugger, and or monitor. Displayed as *Errors
+vrb(text) | Outputs debug information to the screen, debugger, and or monitor. Displayed as *Verbose Information
