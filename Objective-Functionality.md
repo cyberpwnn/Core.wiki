@@ -15,7 +15,7 @@ function newObject(par1, par2)
 end
 
 function Object:example1(s) -- Object:name() is required for a function
-  print(s.. " and par1 is " .. self.par1) -- Looks up the specific object variable.
+  print(s.. " and par1 is " .. self.par1) -- Looks up the specific object
 end
 ```
 
