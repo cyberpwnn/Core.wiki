@@ -10,3 +10,4 @@ inf(text) | Outputs debug information to the screen, debugger, and or monitor. D
 wrn(text) | Outputs debug information to the screen, debugger, and or monitor. Displayed as *Warnings
 err(text) | Outputs debug information to the screen, debugger, and or monitor. Displayed as *Errors
 vrb(text) | Outputs debug information to the screen, debugger, and or monitor. Displayed as *Verbose Information
+loadAPI(path) | Explicitly loads the api at the directed path
