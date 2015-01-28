@@ -13,7 +13,8 @@ end
 
 /core/lib/fileB
 ``` lua
-CPI.require("/not/in/core/lib/directory/fileA") -- This will load that file FIRST, BEFORE this file
+ -- This will load that fileA FIRST, BEFORE this file
+CPI.require("/not/in/core/lib/directory/fileA") -- Waiting for fileA
 
 fileA.test("jello")
 ```
