@@ -3,3 +3,17 @@ Sometimes you will need apis that are sure to be loaded, but since they are load
 
 Using the RequireAPI function, you wont have any trouble. CPI will force your program to yield to the file you require. Once that file is loaded, it is removed from the load cache, and returns that function, allowing CPI to resume loading your file.
 
+/not/in/core/lib/directory/fileA
+``` lua
+-- This file will never be loaded by core unless it is required by another file.
+function test(n)
+  print(tostring(n))
+end
+```
+
+/core/lib/fileB
+``` lua
+CPI.require("/not/in/core/lib/directory/fileA") -- This will load that file FIRST, BEFORE this file
+
+fileA.test("jello")
+```
