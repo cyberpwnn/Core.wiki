@@ -7,8 +7,12 @@ Library | Description
 [[CPI|CPI]] | The Core Programming Interface
 [[Event|Event]] | Managing and Making Events
 [[Filesystem|Filesystem]] | Making and managing Files
-[[CPI|CPI]] | The Core Programming Interface
-
-[[CPI|CPI]] | The Core Programming Interface
-
-[[CPI|CPI]] | The Core Programming Interface
+[[Logger|Logger]] | For all your logging needs
+[[Math|Math]] | For mathematical operations
+[[|Registry|Registry]] | Simple values for long term storage
+[[Renderer|Renderer]] | Rendering and Rastering objects to the screen
+[[String|String]] | String manipulation
+[[Table|Table]] | Table manipulation
+[[Terminal|Terminal]] | Cursors, Colors, & Printing
+[[Thread|Thread]] | Multitasking
+[[UI|UI]] | User Interface
