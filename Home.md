@@ -5,5 +5,10 @@ Library | Description
 -------------| ------------
 [[Configurator|Configurator]] | Configuration File Management
 [[CPI|CPI]] | The Core Programming Interface
-[[Event|Event]] Managing and Making Events
-[[Filesystem|Filesystem]] Making and managing Files
+[[Event|Event]] | Managing and Making Events
+[[Filesystem|Filesystem]] | Making and managing Files
+[[CPI|CPI]] | The Core Programming Interface
+
+[[CPI|CPI]] | The Core Programming Interface
+
+[[CPI|CPI]] | The Core Programming Interface
